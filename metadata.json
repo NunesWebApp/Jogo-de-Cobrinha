@@ -1,0 +1,6 @@
+{
+  "name": "Arcade Snake Ultimate",
+  "description": "Feature-rich retro arcade Snake game with custom themes, Web Audio FX, particle effects, and high score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
